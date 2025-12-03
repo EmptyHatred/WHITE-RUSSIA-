@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WHITE RUSSIA</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="WHITE RUSSIA — официальный сайт. Серверы: RED, GREEN, BLUE." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">WHITE <span>RUSSIA</span></a>
+      <nav class="main-nav">
+        <a href="#home">Главная</a>
+        <a href="#servers">Серверы</a>
+        <a href="#about">О проекте</a>
+        <a href="#donate" class="btn btn-ghost">Поддержать</a>
+      </nav>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>WHITE RUSSIA</h1>
+        <p class="lead">Добро пожаловать на официальный сайт. Выберите сервер и присоединяйтесь — RED, GREEN или BLUE.</p>
+        <div class="server-buttons" id="serverButtons">
+          <button class="server red" data-server="RED">RED</button>
+          <button class="server green" data-server="GREEN">GREEN</button>
+          <button class="server blue" data-server="BLUE">BLUE</button>
+        </div>
+        <div id="serverInfo" class="server-info" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="servers" class="servers container">
+      <h2>Наши серверы</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>RED</h3>
+          <p>Сервер RED — PvP ориентированный, быстрый ресайт, минимальная задержка.</p>
+          <div class="card-actions">
+            <a class="btn" href="#">Подключиться</a>
+            <a class="btn btn-outline" href="#">Подробнее</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>GREEN</h3>
+          <p>Сервер GREEN — экономика, торговля и социальные активности.</p>
+          <div class="card-actions">
+            <a class="btn" href="#">Подключиться</a>
+            <a class="btn btn-outline" href="#">Подробнее</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>BLUE</h3>
+          <p>Сервер BLUE — исследование, рейды и кооперативные миссии.</p>
+          <div class="card-actions">
+            <a class="btn" href="#">Подключиться</a>
+            <a class="btn btn-outline" href="#">Подробнее</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>О проекте</h2>
+      <p>WHITE RUSSIA — сообщество игроков и поклонников. Сайт реализован статически (HTML/CSS/JS) и готов к подключению бекенда: кабинет, донат, система ролей и т. д.</p>
+      <ul>
+        <li>Адаптивный дизайн</li>
+        <li>Доступность (aria)</li>
+        <li>Простая интеграция с бекендом</li>
+      </ul>
+    </section>
+
+    <section id="donate" class="donate container">
+      <h2>Поддержать проект</h2>
+      <p>Вы можете сначала протестировать кнопку — она открывает имитацию модального окна. Интеграция с платёжными системами делается на бекенде.</p>
+      <button id="donateBtn" class="btn">Пожертвовать</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> WHITE RUSSIA — Все права защищены.</p>
+      <p class="small">Серверы: RED • GREEN • BLUE</p>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle">Поддержать WHITE RUSSIA</h3>
+      <p>Это демонстрация модального окна. Для реальной оплаты подключите платёжный шлюз на бекенде.</p>
+      <div class="modal-actions">
+        <button id="confirmDonate" class="btn">Ок</button>
+        <button id="closeModal" class="btn btn-ghost">Отмена</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
